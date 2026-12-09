@@ -72,11 +72,19 @@ footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
   .js section.in .timeline li:nth-child(2)::before{transition-delay:.55s}
   .js section.in .timeline li:nth-child(3)::before{transition-delay:.8s}
 }
+.nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;margin-bottom:3.5rem;font-weight:500}
+.nav a{text-decoration:none;opacity:.85}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.nav .sp{flex:1}
+.nav button{font:inherit;font-weight:600;background:none;color:var(--hero-ink);border:1px solid var(--hero-brass);border-radius:2px;padding:.3rem .8rem;cursor:pointer;min-width:2.6rem}
+.nav button:hover{background:var(--hero-brass);color:#12302A}
+.about p{margin:0;max-width:40rem;font-size:1.15rem}
 </style>
 </head>
 <body>
 <header class="hero">
   <div class="wrap">
+    <nav class="nav" aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Project</a><a href="#contact">Contact</a><span class="sp"></span><button id="lang" data-skip type="button" aria-label="Passer en français">FR</button><button id="theme" data-skip type="button" aria-label="Switch theme">◐</button></nav>
     <p class="role">Business Computing student · Tunis</p>
     <h1>Rayen<br>Sallaouti</h1>
     <p class="lead">I combine code, mathematics and business. My goal is to lead a bank.</p>
@@ -89,6 +97,11 @@ footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
 </header>
 
 <main class="wrap">
+  <section id="about" class="grid">
+    <h2>About</h2>
+    <div class="about"><p>I’m a Business Computing student at ESSECT in Tunis. I write code in Python, C, C#, Java and JavaScript, and I’m building the business and maths foundations I need to reach my goal: becoming a bank CEO.</p></div>
+  </section>
+
   <section id="skills" class="grid">
     <h2>Skills</h2>
     <dl>
@@ -139,6 +152,49 @@ footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
     es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
   },{threshold:0.15});
   document.querySelectorAll('main section').forEach(function(s){io.observe(s);});
+})();
+</script>
+<script>
+(function(){
+  var FR={
+    "About":"À propos","Skills":"Compétences","Education":"Formation","Project":"Projet","Contact":"Contact",
+    "Business Computing student · Tunis":"Étudiant en Business Computing · Tunis",
+    "I combine code, mathematics and business. My goal is to lead a bank.":"J’associe code, mathématiques et business. Mon objectif : diriger une banque.",
+    "Email me":"Écrivez-moi","See my skills":"Mes compétences",
+    "I’m a Business Computing student at ESSECT in Tunis. I write code in Python, C, C#, Java and JavaScript, and I’m building the business and maths foundations I need to reach my goal: becoming a bank CEO.":"Je suis étudiant en Business Computing à l’ESSECT, à Tunis. Je programme en Python, C, C#, Java et JavaScript, et je construis les bases en business et en mathématiques qui me mèneront à mon objectif : devenir PDG de banque.",
+    "Programming":"Programmation","Office tools":"Outils bureautiques","Computer science":"Informatique","Maths and logic":"Maths et logique","Languages":"Langues",
+    "Data structures and algorithms in C, business information systems, networking":"Structures de données et algorithmes en C, systèmes d’information de gestion, réseaux",
+    "Linear algebra, formal logic":"Algèbre linéaire, logique formelle",
+    "Marketing frameworks, e-commerce":"Cadres marketing, e-commerce",
+    "English (good), Arabic (native), French (intermediate), German (A2, Goethe-Institut)":"Anglais (bon), arabe (langue maternelle), français (intermédiaire), allemand (A2, Goethe-Institut)",
+    "English sessions · 2018–2022":"Cours d’anglais · 2018–2022",
+    "Baccalauréat in Mathematics":"Baccalauréat mathématiques","Obtained 2025":"Obtenu en 2025",
+    "Bachelor’s in Business Computing · 2025–2028":"Licence en Business Computing · 2025–2028",
+    "E-commerce business":"Projet e-commerce",
+    "I bought products in bulk and resold them, running the advertising myself to find customers.":"J’ai acheté des produits en gros pour les revendre, en gérant moi-même la publicité pour trouver des clients.",
+    "LinkedIn profile":"Profil LinkedIn","Tunis, Tunisia":"Tunis, Tunisie"
+  };
+  var nodes=[],orig=new Map();
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+    if(!n.nodeValue.trim()||n.parentNode.closest("script,style,[data-skip]"))return NodeFilter.FILTER_REJECT;
+    return NodeFilter.FILTER_ACCEPT;}});
+  while(w.nextNode()){nodes.push(w.currentNode);orig.set(w.currentNode,w.currentNode.nodeValue);}
+  var btn=document.getElementById("lang"),th=document.getElementById("theme"),cur="en";
+  function set(l){
+    nodes.forEach(function(n){var o=orig.get(n),t=o.trim(),r=(l==="fr"&&FR[t])?FR[t]:t;n.nodeValue=o.replace(t,function(){return r;});});
+    document.documentElement.lang=l;
+    btn.textContent=l==="fr"?"EN":"FR";
+    btn.setAttribute("aria-label",l==="fr"?"Switch to English":"Passer en français");
+    try{localStorage.setItem("lang",l);}catch(e){}
+  }
+  try{cur=localStorage.getItem("lang")||"en";}catch(e){}
+  if(cur==="fr")set("fr");
+  btn.onclick=function(){cur=cur==="en"?"fr":"en";set(cur);};
+  th.onclick=function(){
+    var d=document.documentElement;
+    var dark=d.dataset.theme?d.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+    d.dataset.theme=dark?"light":"dark";
+  };
 })();
 </script>
 </body>
