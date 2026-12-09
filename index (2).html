@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rayen Sallaouti – Business Computing Student</title>
+<meta name="claude:search" content="Personal CV website of Rayen Sallaouti, a business computing student in Tunis. It lists education, programming and office skills, and an e-commerce project, with contact details. Styled like a banknote with a green and brass palette. Also known as a portfolio or online résumé.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EDF1EA; --ink:#12302A; --muted:#4B6158; --line:#C5D0C3; --brass:#8A6414; --hero:#12302A; --hero-ink:#EDF1EA; --hero-line:rgba(237,241,234,.13); --hero-brass:#D9B45A;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#0F1A17; --ink:#E6EDE4; --muted:#9DB0A5; --line:#25362F; --brass:#D9B45A; --hero:#0A1311; --hero-ink:#E6EDE4; --hero-line:rgba(230,237,228,.09); --hero-brass:#D9B45A; color-scheme:dark;}
+}
+:root[data-theme="dark"]{--paper:#0F1A17; --ink:#E6EDE4; --muted:#9DB0A5; --line:#25362F; --brass:#D9B45A; --hero:#0A1311; --hero-ink:#E6EDE4; --hero-line:rgba(230,237,228,.09); --hero-brass:#D9B45A; color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header.hero{background:var(--hero);color:var(--hero-ink);position:relative;overflow:hidden;padding:5rem 0 4.5rem}
+header.hero::before{content:"";position:absolute;inset:-20%;
+  background:
+   repeating-radial-gradient(circle at 78% 30%,transparent 0 9px,var(--hero-line) 9px 10px),
+   repeating-radial-gradient(circle at 92% 70%,transparent 0 13px,var(--hero-line) 13px 14px);
+  -webkit-mask-image:linear-gradient(100deg,transparent 15%,#000 75%);mask-image:linear-gradient(100deg,transparent 15%,#000 75%)}
+header.hero .wrap{position:relative}
+.role{margin:0 0 1.25rem;color:var(--hero-brass);font-weight:600;font-size:1rem}
+h1{font:800 clamp(2.9rem,9vw,6rem)/.95 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 1.5rem;letter-spacing:-.025em}
+.lead{max-width:34rem;font-size:1.25rem;margin:0 0 2rem;color:var(--hero-ink)}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.75rem 1.25rem;border:2px solid var(--hero-brass);color:var(--hero-ink);text-decoration:none;font-weight:600;border-radius:2px}
+.btn.fill{background:var(--hero-brass);color:#12302A}
+.btn:hover{background:var(--hero-brass);color:#12302A}
+section{padding:3.5rem 0;border-bottom:1px solid var(--line)}
+h2{font:700 1.75rem/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 1.75rem;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:11rem 1fr;gap:1rem 2.5rem}
+.grid>h2{margin:0}
+dl{margin:0;display:grid;grid-template-columns:11rem 1fr;gap:1.1rem 2rem}
+dt{font-weight:600;color:var(--brass)}
+dd{margin:0}
+.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--brass)}
+.timeline li{position:relative;padding:0 0 1.75rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:calc(-1.5rem - 7px);top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--brass)}
+.timeline b{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;font-size:1.15rem;display:block}
+.timeline span{color:var(--muted);display:block}
+.contact a{display:block;font-size:1.25rem;font-weight:500;margin:.25rem 0;width:fit-content}
+footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
+@media (max-width:42rem){.grid,dl{grid-template-columns:1fr}dl{gap:.2rem 0}dd{margin-bottom:1rem}header.hero{padding:3.5rem 0}}
+@media (prefers-reduced-motion:no-preference){header.hero::before{animation:drift 40s linear infinite alternate}}
+@keyframes drift{to{transform:translate(-3%,2%) scale(1.05)}}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  .role,h1,.lead,.cta{opacity:0;transform:translateY(18px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+  h1{animation-delay:.12s}.lead{animation-delay:.3s}.cta{animation-delay:.45s}
+  .btn{transition:background .2s,color .2s,transform .2s}
+  .btn:hover{transform:translateY(-3px)}
+  .contact a{transition:transform .2s,color .2s}
+  .contact a:hover{transform:translateX(6px);color:var(--brass)}
+  .js section{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .js section.in{opacity:1;transform:none}
+  .js .timeline li::before{transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+  .js section.in .timeline li::before{transform:scale(1)}
+  .js section.in .timeline li:nth-child(1)::before{transition-delay:.3s}
+  .js section.in .timeline li:nth-child(2)::before{transition-delay:.55s}
+  .js section.in .timeline li:nth-child(3)::before{transition-delay:.8s}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="role">Business Computing student · Tunis</p>
+    <h1>Rayen<br>Sallaouti</h1>
+    <p class="lead">I combine code, mathematics and business. My goal is to lead a bank.</p>
+    <div class="cta">
+      <a class="btn fill" href="mailto:rayen.sallaouti0@gmail.com">Email me</a>
+      <a class="btn" href="#skills">See my skills</a>
+      <a class="btn" href="https://www.linkedin.com/in/rayen-sallaouti-360661455/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="skills" class="grid">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Programming</dt><dd>Python, C, C#, Java, JavaScript, HTML, CSS</dd>
+      <dt>Office tools</dt><dd>Excel, PowerPoint, Office</dd>
+      <dt>Computer science</dt><dd>Data structures and algorithms in C, business information systems, networking</dd>
+      <dt>Maths and logic</dt><dd>Linear algebra, formal logic</dd>
+      <dt>Business</dt><dd>Marketing frameworks, e-commerce</dd>
+      <dt>Languages</dt><dd>English (good), Arabic (native), French (intermediate), German (A2, Goethe-Institut)</dd>
+    </dl>
+  </section>
+
+  <section id="education" class="grid">
+    <h2>Education</h2>
+    <ol class="timeline">
+      <li><b>AMIDEAST</b><span>English sessions · 2018–2022</span></li>
+      
+      <li><b>Baccalauréat in Mathematics</b><span>Obtained 2025</span></li>
+      <li><b>ESSECT, Tunis</b><span>Bachelor’s in Business Computing · 2025–2028</span></li>
+    </ol>
+  </section>
+
+  <section id="projects" class="grid">
+    <h2>Project</h2>
+    <div>
+      <b style="font:700 1.15rem 'Bricolage Grotesque',system-ui,sans-serif">E-commerce business</b>
+      <p style="margin:.4rem 0 0;max-width:36rem">I bought products in bulk and resold them, running the advertising myself to find customers.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="grid contact">
+    <h2>Contact</h2>
+    <div>
+      <a href="mailto:rayen.sallaouti0@gmail.com">rayen.sallaouti0@gmail.com</a>
+      <a href="tel:+21629912796">+216 29 912 796</a>
+      <a href="https://www.linkedin.com/in/rayen-sallaouti-360661455/" target="_blank" rel="noopener">LinkedIn profile</a>
+      <span style="color:var(--muted)">Tunis, Tunisia</span>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© Rayen Sallaouti</footer>
+<script>
+(function(){
+  if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:0.15});
+  document.querySelectorAll('main section').forEach(function(s){io.observe(s);});
+})();
+</script>
+</body>
+</html>
