@@ -2,199 +2,176 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Rayen Sallaouti – Business Computing Student</title>
-<meta name="claude:search" content="Personal CV website of Rayen Sallaouti, a business computing student in Tunis. It lists education, programming and office skills, and an e-commerce project, with contact details. Styled like a banknote with a green and brass palette. Also known as a portfolio or online résumé.">
+<title>Rayen Sallaouti – Portfolio</title>
+<meta name="claude:search" content="Scrolling portfolio of Rayen Sallaouti, a business computing student in Tunis aiming to lead a bank. Visitors scroll through a statement that lights up, a journey timeline that fills as you go, skills, languages, an e-commerce project and contact links. Banknote-inspired green and brass design with guilloche patterns. Also a personal website or online résumé.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --paper:#EDF1EA; --ink:#12302A; --muted:#4B6158; --line:#C5D0C3; --brass:#8A6414; --hero:#12302A; --hero-ink:#EDF1EA; --hero-line:rgba(237,241,234,.13); --hero-brass:#D9B45A;
-  color-scheme:light;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--paper:#0F1A17; --ink:#E6EDE4; --muted:#9DB0A5; --line:#25362F; --brass:#D9B45A; --hero:#0A1311; --hero-ink:#E6EDE4; --hero-line:rgba(230,237,228,.09); --hero-brass:#D9B45A; color-scheme:dark;}
-}
-:root[data-theme="dark"]{--paper:#0F1A17; --ink:#E6EDE4; --muted:#9DB0A5; --line:#25362F; --brass:#D9B45A; --hero:#0A1311; --hero-ink:#E6EDE4; --hero-line:rgba(230,237,228,.09); --hero-brass:#D9B45A; color-scheme:dark;}
-*{box-sizing:border-box}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
-.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
-header.hero{background:var(--hero);color:var(--hero-ink);position:relative;overflow:hidden;padding:5rem 0 4.5rem}
-header.hero::before{content:"";position:absolute;inset:-20%;
-  background:
-   repeating-radial-gradient(circle at 78% 30%,transparent 0 9px,var(--hero-line) 9px 10px),
-   repeating-radial-gradient(circle at 92% 70%,transparent 0 13px,var(--hero-line) 13px 14px);
-  -webkit-mask-image:linear-gradient(100deg,transparent 15%,#000 75%);mask-image:linear-gradient(100deg,transparent 15%,#000 75%)}
-header.hero .wrap{position:relative}
-.role{margin:0 0 1.25rem;color:var(--hero-brass);font-weight:600;font-size:1rem}
-h1{font:800 clamp(2.9rem,9vw,6rem)/.95 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 1.5rem;letter-spacing:-.025em}
-.lead{max-width:34rem;font-size:1.25rem;margin:0 0 2rem;color:var(--hero-ink)}
+:root{--paper:#EDF1EA;--ink:#12302A;--muted:#4B6158;--line:#C5D0C3;--brass:#8A6414;--hero:#12302A;--hi:#EDF1EA;--hl:rgba(237,241,234,.13);--hb:#D9B45A;--dim:rgba(18,48,42,.18);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0F1A17;--ink:#E6EDE4;--muted:#9DB0A5;--line:#25362F;--brass:#D9B45A;--hero:#0A1311;--hi:#E6EDE4;--hl:rgba(230,237,228,.09);--dim:rgba(230,237,228,.16);color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0F1A17;--ink:#E6EDE4;--muted:#9DB0A5;--line:#25362F;--brass:#D9B45A;--hero:#0A1311;--hi:#E6EDE4;--hl:rgba(230,237,228,.09);--dim:rgba(230,237,228,.16);color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+h1,h2,h3,.big{font-family:"Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em}
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.5rem}
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;background:var(--hb);transform-origin:0 50%;transform:scaleX(0);z-index:20}
+.hero{min-height:100vh;min-height:100svh;background:var(--hero);color:var(--hi);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.rose{position:absolute;right:-18vmax;top:50%;width:80vmax;height:80vmax;margin-top:-40vmax;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 10px,var(--hl) 10px 11px),repeating-conic-gradient(from 0deg,transparent 0 4deg,var(--hl) 4deg 4.4deg);will-change:transform}
+.nav{position:relative;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;padding:1.5rem 0;font-weight:500}
+.nav a{text-decoration:none;opacity:.85}.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}.nav .sp{flex:1}
+.nav button{font:inherit;font-weight:600;background:none;color:var(--hi);border:1px solid var(--hb);border-radius:2px;padding:.3rem .8rem;cursor:pointer}
+.nav button:hover{background:var(--hb);color:#12302A}
+.hero .in{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:4rem}
+.role{color:var(--hb);font-weight:600;margin:0 0 1rem}
+h1{font-weight:800;font-size:clamp(3.4rem,13vw,9.5rem);line-height:.88;margin:0 0 2rem}
+h1 span{display:block}h1 span+span{padding-left:.6em;color:transparent;-webkit-text-stroke:2px var(--hb)}
 .cta{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-block;padding:.75rem 1.25rem;border:2px solid var(--hero-brass);color:var(--hero-ink);text-decoration:none;font-weight:600;border-radius:2px}
-.btn.fill{background:var(--hero-brass);color:#12302A}
-.btn:hover{background:var(--hero-brass);color:#12302A}
-section{padding:3.5rem 0;border-bottom:1px solid var(--line)}
-h2{font:700 1.75rem/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 1.75rem;letter-spacing:-.01em}
-.grid{display:grid;grid-template-columns:11rem 1fr;gap:1rem 2.5rem}
-.grid>h2{margin:0}
-dl{margin:0;display:grid;grid-template-columns:11rem 1fr;gap:1.1rem 2rem}
-dt{font-weight:600;color:var(--brass)}
-dd{margin:0}
-.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--brass)}
-.timeline li{position:relative;padding:0 0 1.75rem}
-.timeline li:last-child{padding-bottom:0}
-.timeline li::before{content:"";position:absolute;left:calc(-1.5rem - 7px);top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--brass)}
-.timeline b{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;font-size:1.15rem;display:block}
-.timeline span{color:var(--muted);display:block}
-.contact a{display:block;font-size:1.25rem;font-weight:500;margin:.25rem 0;width:fit-content}
+.btn{display:inline-block;padding:.75rem 1.25rem;border:2px solid var(--hb);color:var(--hi);text-decoration:none;font-weight:600;border-radius:2px}
+.btn.f,.btn:hover{background:var(--hb);color:#12302A}
+.cue{position:absolute;bottom:1.5rem;left:50%;transform:translateX(-50%);font-size:.9rem;opacity:.7}
+.marq{background:var(--hb);color:#12302A;overflow:hidden;white-space:nowrap;padding:1rem 0;font:700 clamp(1.4rem,3vw,2rem) "Bricolage Grotesque",sans-serif}
+.marq div{display:inline-block;will-change:transform}
+.marq i{font-style:normal;margin:0 1.2rem;opacity:.5}
+section{padding:7rem 0}
+h2{font-size:clamp(2.2rem,5vw,3.5rem);line-height:1;margin:0 0 3rem}
+.stmt{font:700 clamp(1.9rem,5vw,3.6rem)/1.15 "Bricolage Grotesque",sans-serif;max-width:52rem;margin:0}
+.stmt span{color:var(--dim);transition:color .25s}.stmt span.on{color:var(--ink)}
+.stmt-sub{max-width:38rem;margin:2.5rem 0 0;font-size:1.15rem;color:var(--muted)}
+.path{position:relative;padding-left:3rem}
+.path .track,.path .fill{position:absolute;left:.6rem;top:0;bottom:0;width:3px;background:var(--line)}
+.path .fill{background:var(--brass);transform-origin:top;transform:scaleY(0)}
+.step{position:relative;padding:0 0 5rem}.step:last-child{padding:0}
+.step::before{content:"";position:absolute;left:calc(-3rem + .6rem - 8px);top:.6rem;width:19px;height:19px;border-radius:50%;background:var(--paper);border:3px solid var(--line);transition:border-color .3s,background .3s}
+.step.on::before{border-color:var(--brass);background:var(--brass)}
+.yr{font:800 clamp(2.6rem,7vw,5rem)/1 "Bricolage Grotesque",sans-serif;color:var(--brass)}
+.step h3{font-size:1.6rem;margin:.4rem 0 .2rem}.step p{margin:0;color:var(--muted);max-width:32rem}
+.goal .yr{-webkit-text-stroke:2px var(--brass);color:transparent}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
+.note{border:1px solid var(--line);padding:1.5rem;position:relative;overflow:hidden;border-radius:3px}
+.note::after{content:"";position:absolute;right:-3rem;bottom:-3rem;width:8rem;height:8rem;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 5px,var(--line) 5px 6px)}
+.note b{display:block;color:var(--brass);font-weight:600;margin-bottom:.6rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;position:relative}
+.tags span{border:1px solid var(--ink);border-radius:2px;padding:.15rem .6rem;font-weight:500;font-size:.95rem}
+.lang{display:grid;gap:1.6rem;max-width:40rem}
+.lang div{display:grid;grid-template-columns:1fr auto;gap:.4rem}
+.lang strong{font:700 1.4rem "Bricolage Grotesque",sans-serif}.lang em{font-style:normal;color:var(--muted);align-self:end}
+.lang i{grid-column:1/-1;height:6px;background:var(--line);position:relative}
+.lang i::after{content:"";position:absolute;inset:0;background:var(--brass);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.lang.on i::after{transform:scaleX(var(--v))}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:0;counter-reset:s}
+.flow div{padding:2rem 1.5rem 2rem 0;border-top:3px solid var(--brass)}
+.flow div::before{counter-increment:s;content:counter(s);font:800 3rem/1 "Bricolage Grotesque",sans-serif;color:var(--brass);display:block;margin-bottom:.8rem}
+.flow h3{margin:0 0 .3rem;font-size:1.35rem}.flow p{margin:0;color:var(--muted)}
+.contact{background:var(--hero);color:var(--hi);text-align:left}
+.contact h2{font-size:clamp(3rem,10vw,7rem);color:var(--hi)}
+.contact a.big{display:block;width:fit-content;font-size:clamp(1.3rem,4vw,2.4rem);font-weight:700;text-decoration:none;margin:.3rem 0;border-bottom:2px solid transparent}
+.contact a.big:hover{color:var(--hb);border-color:var(--hb)}
+.contact p{color:var(--hb);margin:2rem 0 0}
 footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
-@media (max-width:42rem){.grid,dl{grid-template-columns:1fr}dl{gap:.2rem 0}dd{margin-bottom:1rem}header.hero{padding:3.5rem 0}}
-@media (prefers-reduced-motion:no-preference){header.hero::before{animation:drift 40s linear infinite alternate}}
-@keyframes drift{to{transform:translate(-3%,2%) scale(1.05)}}
-@keyframes rise{to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:no-preference){
-  .role,h1,.lead,.cta{opacity:0;transform:translateY(18px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
-  h1{animation-delay:.12s}.lead{animation-delay:.3s}.cta{animation-delay:.45s}
-  .btn{transition:background .2s,color .2s,transform .2s}
-  .btn:hover{transform:translateY(-3px)}
-  .contact a{transition:transform .2s,color .2s}
-  .contact a:hover{transform:translateX(6px);color:var(--brass)}
-  .js section{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-  .js section.in{opacity:1;transform:none}
-  .js .timeline li::before{transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
-  .js section.in .timeline li::before{transform:scale(1)}
-  .js section.in .timeline li:nth-child(1)::before{transition-delay:.3s}
-  .js section.in .timeline li:nth-child(2)::before{transition-delay:.55s}
-  .js section.in .timeline li:nth-child(3)::before{transition-delay:.8s}
-}
-.nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;margin-bottom:3.5rem;font-weight:500}
-.nav a{text-decoration:none;opacity:.85}
-.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.nav .sp{flex:1}
-.nav button{font:inherit;font-weight:600;background:none;color:var(--hero-ink);border:1px solid var(--hero-brass);border-radius:2px;padding:.3rem .8rem;cursor:pointer;min-width:2.6rem}
-.nav button:hover{background:var(--hero-brass);color:#12302A}
-.about p{margin:0;max-width:40rem;font-size:1.15rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stmt span{color:var(--ink)}.path .fill{transform:none}.lang i::after{transform:scaleX(var(--v));transition:none}}
 </style>
 </head>
 <body>
+<div id="bar"></div>
 <header class="hero">
-  <div class="wrap">
-    <nav class="nav" aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Project</a><a href="#contact">Contact</a><span class="sp"></span><button id="lang" data-skip type="button" aria-label="Passer en français">FR</button><button id="theme" data-skip type="button" aria-label="Switch theme">◐</button></nav>
-    <p class="role">Business Computing student · Tunis</p>
-    <h1>Rayen<br>Sallaouti</h1>
-    <p class="lead">I combine code, mathematics and business. My goal is to lead a bank.</p>
-    <div class="cta">
-      <a class="btn fill" href="mailto:rayen.sallaouti0@gmail.com">Email me</a>
-      <a class="btn" href="#skills">See my skills</a>
-      <a class="btn" href="https://www.linkedin.com/in/rayen-sallaouti-360661455/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
+  <div class="rose" id="rose"></div>
+  <div class="wrap"><nav class="nav" aria-label="Sections"><a href="#about" data-fr="À propos">About</a><a href="#journey" data-fr="Parcours">Journey</a><a href="#skills" data-fr="Compétences">Skills</a><a href="#project" data-fr="Projet">Project</a><a href="#contact">Contact</a><span class="sp"></span><button id="lang" type="button">FR</button><button id="theme" type="button" aria-label="Switch theme">◐</button></nav></div>
+  <div class="wrap in">
+    <p class="role" data-fr="Étudiant en Business Computing, Tunis">Business Computing student in Tunis</p>
+    <h1><span>Rayen</span><span>Sallaouti</span></h1>
+    <div class="cta"><a class="btn f" href="mailto:rayen.sallaouti0@gmail.com" data-fr="Écrivez-moi">Email me</a><a class="btn" href="#journey" data-fr="Voir mon parcours">See my journey</a><a class="btn" href="https://www.linkedin.com/in/rayen-sallaouti-360661455/" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
+  <div class="cue" data-fr="Faites défiler ↓">Scroll ↓</div>
 </header>
 
-<main class="wrap">
-  <section id="about" class="grid">
-    <h2>About</h2>
-    <div class="about"><p>I’m a Business Computing student at ESSECT in Tunis. I write code in Python, C, C#, Java and JavaScript, and I’m building the business and maths foundations I need to reach my goal: becoming a bank CEO.</p></div>
-  </section>
+<div class="marq" aria-hidden="true"><div id="mq">Python<i>✦</i>C<i>✦</i>C#<i>✦</i>Java<i>✦</i>JavaScript<i>✦</i>HTML<i>✦</i>CSS<i>✦</i>Excel<i>✦</i>Linear algebra<i>✦</i>Formal logic<i>✦</i>Networking<i>✦</i>Marketing<i>✦</i>Python<i>✦</i>C<i>✦</i>C#<i>✦</i>Java<i>✦</i>JavaScript<i>✦</i>HTML<i>✦</i>CSS<i>✦</i>Excel<i>✦</i>Linear algebra<i>✦</i>Formal logic<i>✦</i>Networking<i>✦</i>Marketing<i>✦</i></div></div>
 
-  <section id="skills" class="grid">
-    <h2>Skills</h2>
-    <dl>
-      <dt>Programming</dt><dd>Python, C, C#, Java, JavaScript, HTML, CSS</dd>
-      <dt>Office tools</dt><dd>Excel, PowerPoint, Office</dd>
-      <dt>Computer science</dt><dd>Data structures and algorithms in C, business information systems, networking</dd>
-      <dt>Maths and logic</dt><dd>Linear algebra, formal logic</dd>
-      <dt>Business</dt><dd>Marketing frameworks, e-commerce</dd>
-      <dt>Languages</dt><dd>English (good), Arabic (native), French (intermediate), German (A2, Goethe-Institut)</dd>
-    </dl>
-  </section>
+<main>
+<section id="about" class="wrap">
+  <p class="stmt" id="stmt"></p>
+  <p class="stmt-sub" data-fr="Je suis étudiant en Business Computing à l’ESSECT, à Tunis. Je programme en Python, C, C#, Java et JavaScript, et je construis les bases en business et en mathématiques qui me mèneront à mon objectif : devenir PDG de banque.">I’m a Business Computing student at ESSECT in Tunis. I write code in Python, C, C#, Java and JavaScript, and I’m building the business and maths foundations I need to reach my goal: becoming a bank CEO.</p>
+</section>
 
-  <section id="education" class="grid">
-    <h2>Education</h2>
-    <ol class="timeline">
-      <li><b>AMIDEAST</b><span>English sessions · 2018–2022</span></li>
-      
-      <li><b>Baccalauréat in Mathematics</b><span>Obtained 2025</span></li>
-      <li><b>ESSECT, Tunis</b><span>Bachelor’s in Business Computing · 2025–2028</span></li>
-    </ol>
-  </section>
+<section id="journey" class="wrap">
+  <h2 data-fr="Parcours">Journey</h2>
+  <div class="path" id="path"><div class="track"></div><div class="fill" id="fill"></div>
+    <div class="step"><div class="yr">2018</div><h3>AMIDEAST</h3><p data-fr="Cours d’anglais, 2018–2022">English sessions, 2018–2022</p></div>
+    <div class="step"><div class="yr">2025</div><h3 data-fr="Baccalauréat mathématiques">Baccalauréat in Mathematics</h3><p data-fr="Obtenu en 2025">Obtained in 2025</p></div>
+    <div class="step"><div class="yr">2025</div><h3>ESSECT, Tunis</h3><p data-fr="Licence en Business Computing, 2025–2028">Bachelor’s in Business Computing, 2025–2028</p></div>
+    <div class="step goal"><div class="yr" data-fr="Objectif">Next</div><h3 data-fr="Diriger une banque">Lead a bank</h3><p data-fr="Le code, les maths et le business au service d’un seul objectif.">Code, maths and business working toward one goal.</p></div>
+  </div>
+</section>
 
-  <section id="projects" class="grid">
-    <h2>Project</h2>
-    <div>
-      <b style="font:700 1.15rem 'Bricolage Grotesque',system-ui,sans-serif">E-commerce business</b>
-      <p style="margin:.4rem 0 0;max-width:36rem">I bought products in bulk and resold them, running the advertising myself to find customers.</p>
-    </div>
-  </section>
+<section id="skills" class="wrap">
+  <h2 data-fr="Compétences">Skills</h2>
+  <div class="sk">
+    <div class="note"><b data-fr="Programmation">Programming</b><div class="tags"><span>Python</span><span>C</span><span>C#</span><span>Java</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div>
+    <div class="note"><b data-fr="Informatique">Computer science</b><div class="tags"><span data-fr="Structures de données en C">Data structures in C</span><span data-fr="Algorithmes">Algorithms</span><span data-fr="Systèmes d’information">Information systems</span><span data-fr="Réseaux">Networking</span></div></div>
+    <div class="note"><b data-fr="Maths et logique">Maths and logic</b><div class="tags"><span data-fr="Algèbre linéaire">Linear algebra</span><span data-fr="Logique formelle">Formal logic</span></div></div>
+    <div class="note"><b>Business</b><div class="tags"><span data-fr="Cadres marketing">Marketing frameworks</span><span>E-commerce</span></div></div>
+    <div class="note"><b data-fr="Outils bureautiques">Office tools</b><div class="tags"><span>Excel</span><span>PowerPoint</span><span>Office</span></div></div>
+  </div>
+  <h2 style="margin-top:6rem" data-fr="Langues">Languages</h2>
+  <div class="lang" id="langs">
+    <div><strong data-fr="Arabe">Arabic</strong><em data-fr="Langue maternelle">Native</em><i style="--v:1"></i></div>
+    <div><strong data-fr="Anglais">English</strong><em data-fr="Bon">Good</em><i style="--v:.8"></i></div>
+    <div><strong data-fr="Français">French</strong><em data-fr="Intermédiaire">Intermediate</em><i style="--v:.55"></i></div>
+    <div><strong data-fr="Allemand">German</strong><em>A2, Goethe-Institut</em><i style="--v:.3"></i></div>
+  </div>
+</section>
 
-  <section id="contact" class="grid contact">
-    <h2>Contact</h2>
-    <div>
-      <a href="mailto:rayen.sallaouti0@gmail.com">rayen.sallaouti0@gmail.com</a>
-      <a href="tel:+21629912796">+216 29 912 796</a>
-      <a href="https://www.linkedin.com/in/rayen-sallaouti-360661455/" target="_blank" rel="noopener">LinkedIn profile</a>
-      <span style="color:var(--muted)">Tunis, Tunisia</span>
-    </div>
-  </section>
+<section id="project" class="wrap">
+  <h2 data-fr="Projet e-commerce">E-commerce project</h2>
+  <div class="flow">
+    <div><h3 data-fr="Acheter en gros">Buy in bulk</h3><p data-fr="J’ai sourcé des produits en gros pour réduire le coût unitaire.">I sourced products in bulk to keep the unit cost low.</p></div>
+    <div><h3 data-fr="Faire la publicité">Advertise</h3><p data-fr="J’ai géré moi-même la publicité pour trouver des clients.">I ran the advertising myself to find customers.</p></div>
+    <div><h3 data-fr="Revendre">Resell</h3><p data-fr="J’ai revendu les produits directement aux clients.">I resold the products directly to customers.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 data-fr="Parlons.">Let’s talk.</h2>
+    <a class="big" href="mailto:rayen.sallaouti0@gmail.com">rayen.sallaouti0@gmail.com</a>
+    <a class="big" href="tel:+21629912796">+216 29 912 796</a>
+    <a class="big" href="https://www.linkedin.com/in/rayen-sallaouti-360661455/" target="_blank" rel="noopener" data-fr="Profil LinkedIn">LinkedIn profile</a>
+    <p data-fr="Tunis, Tunisie">Tunis, Tunisia</p>
+  </div>
+</section>
 </main>
-
 <footer class="wrap">© Rayen Sallaouti</footer>
+
 <script>
 (function(){
-  if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
-  document.documentElement.classList.add('js');
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
-  },{threshold:0.15});
-  document.querySelectorAll('main section').forEach(function(s){io.observe(s);});
-})();
-</script>
-<script>
-(function(){
-  var FR={
-    "About":"À propos","Skills":"Compétences","Education":"Formation","Project":"Projet","Contact":"Contact",
-    "Business Computing student · Tunis":"Étudiant en Business Computing · Tunis",
-    "I combine code, mathematics and business. My goal is to lead a bank.":"J’associe code, mathématiques et business. Mon objectif : diriger une banque.",
-    "Email me":"Écrivez-moi","See my skills":"Mes compétences",
-    "I’m a Business Computing student at ESSECT in Tunis. I write code in Python, C, C#, Java and JavaScript, and I’m building the business and maths foundations I need to reach my goal: becoming a bank CEO.":"Je suis étudiant en Business Computing à l’ESSECT, à Tunis. Je programme en Python, C, C#, Java et JavaScript, et je construis les bases en business et en mathématiques qui me mèneront à mon objectif : devenir PDG de banque.",
-    "Programming":"Programmation","Office tools":"Outils bureautiques","Computer science":"Informatique","Maths and logic":"Maths et logique","Languages":"Langues",
-    "Data structures and algorithms in C, business information systems, networking":"Structures de données et algorithmes en C, systèmes d’information de gestion, réseaux",
-    "Linear algebra, formal logic":"Algèbre linéaire, logique formelle",
-    "Marketing frameworks, e-commerce":"Cadres marketing, e-commerce",
-    "English (good), Arabic (native), French (intermediate), German (A2, Goethe-Institut)":"Anglais (bon), arabe (langue maternelle), français (intermédiaire), allemand (A2, Goethe-Institut)",
-    "English sessions · 2018–2022":"Cours d’anglais · 2018–2022",
-    "Baccalauréat in Mathematics":"Baccalauréat mathématiques","Obtained 2025":"Obtenu en 2025",
-    "Bachelor’s in Business Computing · 2025–2028":"Licence en Business Computing · 2025–2028",
-    "E-commerce business":"Projet e-commerce",
-    "I bought products in bulk and resold them, running the advertising myself to find customers.":"J’ai acheté des produits en gros pour les revendre, en gérant moi-même la publicité pour trouver des clients.",
-    "LinkedIn profile":"Profil LinkedIn","Tunis, Tunisia":"Tunis, Tunisie"
-  };
-  var nodes=[],orig=new Map();
-  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
-    if(!n.nodeValue.trim()||n.parentNode.closest("script,style,[data-skip]"))return NodeFilter.FILTER_REJECT;
-    return NodeFilter.FILTER_ACCEPT;}});
-  while(w.nextNode()){nodes.push(w.currentNode);orig.set(w.currentNode,w.currentNode.nodeValue);}
-  var btn=document.getElementById("lang"),th=document.getElementById("theme"),cur="en";
-  function set(l){
-    nodes.forEach(function(n){var o=orig.get(n),t=o.trim(),r=(l==="fr"&&FR[t])?FR[t]:t;n.nodeValue=o.replace(t,function(){return r;});});
-    document.documentElement.lang=l;
-    btn.textContent=l==="fr"?"EN":"FR";
-    btn.setAttribute("aria-label",l==="fr"?"Switch to English":"Passer en français");
-    try{localStorage.setItem("lang",l);}catch(e){}
+  var S={en:"I combine code, mathematics and business. My goal is to lead a bank.",fr:"J’associe code, mathématiques et business. Mon objectif : diriger une banque."};
+  var stmt=document.getElementById("stmt"),words=[],cur="en";
+  function split(l){stmt.innerHTML="";words=S[l].split(" ").map(function(w){var s=document.createElement("span");s.textContent=w+" ";stmt.appendChild(s);return s;});}
+  var tr=[].slice.call(document.querySelectorAll("[data-fr]"));tr.forEach(function(e){e.dataset.en=e.textContent;});
+  function setLang(l){cur=l;split(l);tr.forEach(function(e){e.textContent=l==="fr"?e.dataset.fr:e.dataset.en;});document.documentElement.lang=l;lb.textContent=l==="fr"?"EN":"FR";try{localStorage.setItem("lang",l);}catch(e){}tick();}
+  var lb=document.getElementById("lang");lb.onclick=function(){setLang(cur==="en"?"fr":"en");};
+  document.getElementById("theme").onclick=function(){var d=document.documentElement,dk=d.dataset.theme?d.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;d.dataset.theme=dk?"light":"dark";};
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var bar=document.getElementById("bar"),rose=document.getElementById("rose"),mq=document.getElementById("mq"),fill=document.getElementById("fill"),path=document.getElementById("path"),steps=[].slice.call(document.querySelectorAll(".step")),langs=document.getElementById("langs");
+  function tick(){
+    var y=scrollY,h=innerHeight,max=document.documentElement.scrollHeight-h;
+    bar.style.transform="scaleX("+(max>0?y/max:0)+")";
+    if(reduce){words.forEach(function(w){w.classList.add("on");});steps.forEach(function(s){s.classList.add("on");});langs.classList.add("on");return;}
+    rose.style.transform="rotate("+(y*.08)+"deg)";
+    mq.style.transform="translateX("+(-(y*.6)%(mq.scrollWidth/2))+"px)";
+    var r=stmt.getBoundingClientRect(),p=Math.min(1,Math.max(0,(h*.85-r.top)/(r.height+h*.4)));
+    words.forEach(function(w,i){w.classList.toggle("on",i<p*words.length);});
+    var pr=path.getBoundingClientRect(),fp=Math.min(1,Math.max(0,(h*.6-pr.top)/pr.height));
+    fill.style.transform="scaleY("+fp+")";
+    steps.forEach(function(s){s.classList.toggle("on",s.getBoundingClientRect().top<h*.6);});
+    if(langs.getBoundingClientRect().top<h*.8)langs.classList.add("on");
   }
-  try{cur=localStorage.getItem("lang")||"en";}catch(e){}
-  if(cur==="fr")set("fr");
-  btn.onclick=function(){cur=cur==="en"?"fr":"en";set(cur);};
-  th.onclick=function(){
-    var d=document.documentElement;
-    var dark=d.dataset.theme?d.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
-    d.dataset.theme=dark?"light":"dark";
-  };
+  var cl="en";try{cl=localStorage.getItem("lang")||"en";}catch(e){}
+  setLang(cl);
+  var t=false;addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(function(){tick();t=false;});}},{passive:true});
+  addEventListener("resize",tick);
 })();
 </script>
 </body>
